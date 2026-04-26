@@ -1,0 +1,12 @@
+functions
+detectTrain: real -> bool
+detectTrain(distance) ==
+  distance <= 1000;
+  
+  
+ functions 
+  controlBarrier: bool -> seq of char
+controlBarrier(trainDetected) ==
+  if trainDetected = true
+  then "Close Barrier"
+  else "Open Barrier";

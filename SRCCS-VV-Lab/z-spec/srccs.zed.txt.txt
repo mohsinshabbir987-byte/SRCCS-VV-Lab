@@ -1,0 +1,13 @@
+[TRAIN]
+
+STATE ::= Idle | Approaching | Closed | Emergency
+BARRIER ::= Open | Closed
+
+SRCCS_State
+========================
+trainDetected : BOOL
+barrier       : BARRIER
+systemState   : STATE
+alarm         : BOOL
+------------------------
+trainDetected = true ⇒ barrier = Closed

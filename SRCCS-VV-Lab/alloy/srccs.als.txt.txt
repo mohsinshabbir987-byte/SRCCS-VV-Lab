@@ -1,0 +1,15 @@
+sig Train {}
+
+sig Barrier {}
+
+sig Sensor {
+  detects: set Train
+}
+
+
+sig OpenBarrier in Barrier {}
+
+fact Safety {
+  all b: Barrier, s: Sensor |
+    no s.detects implies b not in OpenBarrier
+}

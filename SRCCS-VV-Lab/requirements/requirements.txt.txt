@@ -1,0 +1,5 @@
+1. Train detected within 1000 meters → system enters Approaching state
+2. Barrier must close within 5 seconds
+3. Warning lights activate before barrier closes
+4. Barrier remains closed until train passes
+5. Barrier must never be open when train is present
